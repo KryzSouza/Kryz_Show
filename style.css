@@ -1,0 +1,308 @@
+/* ========================= */
+/* CONFIGURAÇÕES GERAIS      */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    overflow:hidden;
+    background:transparent;
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+/* ========================= */
+
+.container{
+
+    position:relative;
+
+    width:700px;
+    height:420px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* ========================= */
+/* CIRCULO CENTRAL           */
+/* ========================= */
+
+.circle{
+
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    border-radius:50%;
+
+    border:8px solid #17d8ff;
+
+    animation:
+
+        neonCircle 2s infinite alternate,
+        rotateCircle 16s linear infinite;
+
+    box-shadow:
+
+        0 0 20px #17d8ff,
+        0 0 40px #17d8ff,
+        0 0 80px #17d8ff,
+        0 0 140px #17d8ff;
+
+}
+
+/* ========================= */
+/* ARCOS                     */
+/* ========================= */
+
+.arc{
+
+    position:absolute;
+
+    width:420px;
+    height:420px;
+
+    border-radius:50%;
+
+    border:8px solid transparent;
+
+}
+
+.arc-top{
+
+    border-top:8px solid #17d8ff;
+
+    animation:
+
+        rotateTop 12s linear infinite,
+        neonBlue 2s infinite alternate;
+
+    box-shadow:
+        0 0 15px #17d8ff,
+        0 0 30px #17d8ff,
+        0 0 70px #17d8ff;
+
+}
+
+.arc-bottom{
+
+    border-bottom:8px solid #ff4fd8;
+
+    animation:
+
+        rotateBottom 14s linear infinite,
+        neonPink 1.7s infinite alternate;
+
+    box-shadow:
+        0 0 15px #ff4fd8,
+        0 0 30px #ff4fd8,
+        0 0 70px #ff4fd8;
+
+}
+
+/* ========================= */
+/* TEXTO                     */
+/* ========================= */
+
+.logo{
+
+    position:absolute;
+
+    text-align:center;
+
+    z-index:100;
+
+}
+
+.kryz{
+
+    display:block;
+
+    font-size:88px;
+
+    font-weight:900;
+
+    color:#17d8ff;
+
+    letter-spacing:5px;
+
+    text-shadow:
+
+        0 0 8px #17d8ff,
+        0 0 18px #17d8ff,
+        0 0 40px #17d8ff,
+        0 0 80px #17d8ff;
+
+    animation:textBlue 2s infinite;
+
+}
+
+.show{
+
+    display:block;
+
+    margin-top:-10px;
+
+    font-size:55px;
+
+    font-weight:900;
+
+    color:#ff4fd8;
+
+    letter-spacing:12px;
+
+    text-shadow:
+
+        0 0 8px #ff4fd8,
+        0 0 18px #ff4fd8,
+        0 0 40px #ff4fd8,
+        0 0 80px #ff4fd8;
+
+    animation:textPink 1.8s infinite;
+
+}
+
+/* ========================= */
+/* ANIMAÇÕES                 */
+/* ========================= */
+
+@keyframes rotateTop{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes rotateBottom{
+
+    from{
+        transform:rotate(360deg);
+    }
+
+    to{
+        transform:rotate(0deg);
+    }
+
+}
+
+@keyframes rotateCircle{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(-360deg);
+    }
+
+}
+
+@keyframes neonBlue{
+
+    from{
+
+        opacity:.65;
+
+        filter:brightness(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        filter:brightness(1.6);
+
+    }
+
+}
+
+@keyframes neonPink{
+
+    from{
+
+        opacity:.60;
+
+        filter:brightness(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        filter:brightness(1.6);
+
+    }
+
+}
+
+@keyframes neonCircle{
+
+    from{
+
+        filter:brightness(.7);
+
+    }
+
+    to{
+
+        filter:brightness(1.8);
+
+    }
+
+}
+
+@keyframes textBlue{
+
+    0%,100%{
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        opacity:.7;
+
+    }
+
+}
+
+@keyframes textPink{
+
+    0%,100%{
+
+        opacity:1;
+
+    }
+
+    40%{
+
+        opacity:.6;
+
+    }
+
+}
